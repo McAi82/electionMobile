@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "occ-election-mobile",
+    "slug": "occ-election-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/occlogo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/occlogo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to register and verify your face for secure voting.",
+        "NSLocationWhenInUseUsageDescription": "We record the location where your vote is cast to help prevent fraud.",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "bundleIdentifier": "com.anonymous.occelectionmobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/occlogo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ],
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.occelectionmobile"
+    },
+    "web": {
+      "bundler": "metro",
+      "softwareKeyboardLayoutMode": "pan",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 26
+          }
+        }
+      ],
+      "expo-av",
+      "react-native-fast-tflite",
+      "expo-asset",
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "56c66cc5-c42f-489f-9eff-0e490c2c1ab1"
+      }
+    }
+  }
+}
